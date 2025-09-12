@@ -1,2 +1,10 @@
 # Ignore the local db
-instance/test.db 
+instance/test.db
+
+# Ignore Python cache
+__pycache__/   # ignores the __pycache__ folders created by Python
+*.pyc          # ignores compiled Python bytecode files
+
+# Ignore environment
+.env           # ignores your environment variable file (often contains secrets!)
+venv/          # ignores your virtual environment folder
